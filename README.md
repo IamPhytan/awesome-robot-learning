@@ -9,6 +9,22 @@ Resources for collecting demonstrations, building robot learning systems, traini
 
 - [Data Collection](#data-collection)
 - [Robot Hardware](#robot-hardware)
+  - [Small Robot Arms](#small-robot-arms)
+  - [Medium Robot Arms](#medium-robot-arms)
+  - [Collaborative Robot Arms](#collaborative-robot-arms)
+  - [Single-Arm Mobile Robots](#single-arm-mobile-robots)
+  - [Dual-Arm Mobile Robots](#dual-arm-mobile-robots)
+  - [Mobile Torso Robots](#mobile-torso-robots)
+  - [Bipedal Robots](#bipedal-robots)
+- [Robot Learning Frameworks](#robot-learning-frameworks)
+- [Simulation](#simulation)
+- [Benchmarks](#benchmarks)
+  - [Simulation Benchmarks](#simulation-benchmarks)
+  - [Simulation and Real-World Benchmarks](#simulation-and-real-world-benchmarks)
+  - [Real-World Benchmarks](#real-world-benchmarks)
+- [Learning Resources](#learning-resources)
+  - [Courses and Lectures](#courses-and-lectures)
+  - [Publications](#publications)
 
 ## Data Collection
 
@@ -77,7 +93,7 @@ Platforms with dual arms mounted on a mobile base in a top-facing configuration.
 - [Galaxea R1 Lite](https://galaxea-ai.com/en/product2.html) - Mobile bimanual manipulation platform with two top-mounted 6-DoF arms, a 3-DoF articulated torso, and an omnidirectional base.
 - [XLeRobot](https://github.com/Vector-Wangel/XLeRobot) - Low-cost, open-source mobile bimanual robot built on LeRobot, SO-100/SO-101, LeKiwi, and Bambot.
 
-### Mobile Torso (side-facing base link)
+### Mobile Torso Robots
 
 Platforms with arms mounted on a torso in a side-facing configuration.
 
@@ -153,10 +169,10 @@ Environments and evaluation suites for measuring robot policy performance, gener
 - [Carnegie Mellon University - Introduction to Robot Learning (16-831)](https://16-831-s24.github.io) - Guanya Shi's course on the foundations of robot decision-making, covering reinforcement learning, imitation learning, visual learning, and sim-to-real transfer.
 - [Mila / Université de Montréal - Robot Learning (2025)](https://www.youtube.com/playlist?list=PLMe2pHxzxHp-UJ1jd-uuGSGK7P7Phtm-f) - Glen Berseth's graduate course focusing on foundation models, scaling deep reinforcement learning, and generalist robot policies.
 - [TU Berlin - Marc Toussaint's AI Lectures](https://marctoussaint.github.io/AI-lectures/) - Lecture notes and slides covering the mathematical and algorithmic foundations of robotics, optimization, machine learning, and robot learning.
-  - [GitHub](https://github.com/MarcToussaint/AI-lectures).
+  - [GitHub](https://github.com/MarcToussaint/AI-lectures)
   - [TU Berlin website](https://www.user.tu-berlin.de/mtoussai/teaching)
 
-### Books, Tutorials, and Surveys
+### Publications
 
 - [From World Models to World Action Models: A Concise Tutorial for Robotics](https://arxiv.org/abs/2607.00836) - Tutorial on world models and world action models for robotics.
 - [Robot Learning](https://robotlearningbook.com) - Online book by Glen Berseth on robot learning.
