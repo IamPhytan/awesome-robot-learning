@@ -177,6 +177,8 @@ Environments and evaluation suites for measuring robot policy performance, gener
 - [From World Models to World Action Models: A Concise Tutorial for Robotics](https://arxiv.org/abs/2607.00836) - Tutorial on world models and world action models for robotics.
 - [Robot Learning](https://robotlearningbook.com) - Online book by Glen Berseth on robot learning.
 - [Robot Learning: A Tutorial](https://arxiv.org/abs/2510.12403) - Introduction to robot learning methods, accompanied by interactive educational material, written by the LeRobot 🤗 team. ([Hugging Face Space](https://huggingface.co/spaces/lerobot/robot-learning-tutorial))
+- [State of VLA Research at ICLR 2026](https://mbreuss.github.io/blog_post_iclr_26_vla.html) - State of VLA Research at the end of 2025, based on the submissions to the International Conference on Learning Representations (ICLR) 2026.
+- [State of Robot VLA/WAM Research at ICLR 2027](https://research.nvidia.com/labs/srl/projects/vla-iclr-2027) - State of VLA/WAM Research at the end of 2026, based on the submissions to the International Conference on Learning Representations (ICLR) 2027.
 - [World Model for Robot Learning: A Comprehensive Survey](https://arxiv.org/abs/2605.00080) - Survey of world models and their applications to robot learning.
 
 ## Contributing
