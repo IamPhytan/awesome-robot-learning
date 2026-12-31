@@ -120,6 +120,7 @@ Software and research frameworks for teleoperation, dataset collection, training
 
 Physics engines and simulation platforms for robot learning, policy evaluation, and sim-to-real transfer.
 
+- [BotsTest AI Lab](https://ai.botstest.com/) - Zero-install browser robotics simulation workbench powered by MuJoCo 4.2.0 WASM and Rapier3D across 74 official MuJoCo Menagerie robots with 3-tier physics-verified tasks.
 - [Genesis World](https://genesis-world.readthedocs.io) - Physics simulation platform for robotics and embodied AI research.
 - [Isaac Sim](https://github.com/isaac-sim/IsaacSim) - NVIDIA robotics simulator for physics-based simulation, sensor modeling, and synthetic data generation.
 - [MuJoCo](https://mujoco.org) - Physics engine for simulating articulated mechanical systems and contact dynamics.
